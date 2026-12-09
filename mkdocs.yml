@@ -1,0 +1,42 @@
+site_name: DevOps Field Notes
+site_description: A 180-Day Hands-On Journey into DevOps and DevSecOps
+site_author: MadurangaSD
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+  nav:
+  - Home: index.md
+  - Linux Fundamentals:
+      - Day 01 - System Health Reporter: linux/day01.md
+      - Day 02 - Filesystem Fundamentals: linux/day02.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - tables
+
+docs_dir: docs
