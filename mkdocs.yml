@@ -30,8 +30,9 @@ theme:
   nav:
   - Home: index.md
   - Linux Fundamentals:
-      - Day 01 - System Health Reporter: linux/day01.md
-      - Day 02 - Filesystem Fundamentals: linux/day02.md
+      - Day 01: linux/day01.md
+      - Day 02: linux/day02.md
+      - Day 03: linux/day03.md
 
 markdown_extensions:
   - admonition
