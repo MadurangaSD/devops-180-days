@@ -34,7 +34,7 @@ theme:
       - Day 02: linux/day02.md
       - Day 03: linux/day03.md
       - Day 04: linux/day04.md
-
+      - Day 05 - Linux Services & systemd: linux/day05.md
 markdown_extensions:
   - admonition
   - pymdownx.details
