@@ -27,7 +27,7 @@ theme:
         icon: material/brightness-4
         name: Switch to light mode
 
-  nav:
+nav:
   - Home: index.md
   - Linux Fundamentals:
       - Day 01: linux/day01.md
@@ -35,6 +35,8 @@ theme:
       - Day 03: linux/day03.md
       - Day 04: linux/day04.md
       - Day 05 - Linux Services & systemd: linux/day05.md
+      - Day 06 - Linux Networking Fundamentals: linux/day06.md
+
 markdown_extensions:
   - admonition
   - pymdownx.details
